@@ -33,4 +33,4 @@ Business Questions Answered
 Workbook Download
 Due to GitHub file size limitations, the workbook is available via Google Drive link below.
 
-[(Retail Sales Analytic Dashboard)](https://docs.google.com/spreadsheets/d/1QwPM7herNbQr7Us-L7NX8AY8ImCdwnE3/edit?usp=sharing&ouid=115304207914155332404&rtpof=true&sd=true)
+[(Retail Sales Analytic Dashboard)](https://github.com/mcrossley-analytics/retail-sales-analytics-dashboard/raw/refs/heads/main/Retail%20Sales%20Analytic%20Dashboard.xlsx)
