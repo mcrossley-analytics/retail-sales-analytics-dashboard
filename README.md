@@ -81,6 +81,7 @@ Key Findings
     - The second-ranked product by revenue, the Martin Yale letter opener, generated $11,826 in Sales but recorded a $1,233 loss, demonstrating why revenue rankings should be evaluated alongside Profit.
   
   Regional and Customer Performance
+  
     - The West was the strongest region, producing $250,633 in Sales and $43,901 in Profit.
     - The Central region recorded a Profit Margin of only 5.1%.
     - California was the strongest state, generating $146,729 in Sales and $29,403 in Profit.
@@ -90,6 +91,7 @@ Key Findings
     - Raymond Buch was the highest-revenue customer, producing $14,203 in Sales.
 
 Statistical Analysis
+
   The project extends beyond dashboard reporting by examining the distribution of order-line Sales and Profit.
   
   Measures of Central Tendency
