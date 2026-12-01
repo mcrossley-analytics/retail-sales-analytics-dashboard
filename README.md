@@ -72,6 +72,7 @@ Key Findings
     - Tables recorded an $8,141 loss, while Machines recorded a $2,869 loss.
   
   Products and Revenue Drivers
+  
     - Technology contributed 37.1% of total revenue.
     - Office Supplies contributed 33.6%.
     - Furniture contributed 29.3%.
