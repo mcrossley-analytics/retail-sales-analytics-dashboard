@@ -191,6 +191,7 @@ Data Model	                 Contains the structured analytical table and derived
 Supporting Analysis	         Contains category, region, customer, product, and monthly PivotTables
 
 Download the Interactive Workbook
+
 Download the completed Excel workbook
 
 The workbook should be downloaded and opened in the Microsoft Excel desktop application. Some features, including PivotCharts, slicers, structured references, and the Excel Data Model, may not function correctly in a browser or Google Sheets preview.
