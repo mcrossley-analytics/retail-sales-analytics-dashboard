@@ -1,3 +1,4 @@
+<img width="957" height="505" alt="executive-dashboard" src="https://github.com/user-attachments/assets/ae543d22-895c-497c-b949-a1bebf029d95" />
 Retail Sales Analytics Dashboard
 
 Project Overview
@@ -20,7 +21,7 @@ Project Overview
     Data type: Historical retail transaction data
 
 Executive Dashboard
-screenshots/executive-dashboard.png
+<img width="957" height="505" alt="executive-dashboard" src="https://github.com/user-attachments/assets/151f27c8-76d4-4941-8793-bd437d29561b" />
 
   The dashboard was designed to provide a high-level view of business performance while allowing users to explore the data through interactive Excel slicers.
   
@@ -129,13 +130,11 @@ Distribution Analysis
   Profit outliers occurred on both sides of the distribution, including unusually large losses and unusually high profits.
   
 Statistical Analysis Screenshots
-screenshots/statistical-analysis-1.png
 
-screenshots/statistical-analysis-2.png
-
-screenshots/statistical-analysis-3.png
-
-screenshots/statistical-analysis-4.png
+<img width="959" height="505" alt="statistical-analysis 1" src="https://github.com/user-attachments/assets/eb06838a-3ab3-4b33-956e-3685bb685b07" />
+<img width="959" height="503" alt="statistical-analysis 2" src="https://github.com/user-attachments/assets/e3b3fcf4-450c-4137-b43e-8d86b3f6def5" />
+<img width="959" height="503" alt="statistical-analysis 3" src="https://github.com/user-attachments/assets/2f0bcaf0-b594-47e3-8ab9-94838b392893" />
+<img width="959" height="395" alt="statistical-analysis 4" src="https://github.com/user-attachments/assets/e2c4f185-3685-4bc0-984a-c600ce444379" />
 
 Risks and Opportunities
   Risks
