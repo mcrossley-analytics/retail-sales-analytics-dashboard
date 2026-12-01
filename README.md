@@ -22,6 +22,7 @@ Project Overview
     Data type: Historical retail transaction data
 
 Executive Dashboard
+
 <img width="957" height="505" alt="executive-dashboard" src="https://github.com/user-attachments/assets/151f27c8-76d4-4941-8793-bd437d29561b" />
 
   The dashboard was designed to provide a high-level view of business performance while allowing users to explore the data through interactive Excel slicers.
