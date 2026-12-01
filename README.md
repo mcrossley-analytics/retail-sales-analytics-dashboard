@@ -190,9 +190,9 @@ Raw Data	                   Preserves the original transaction-level records
 Data Model	                 Contains the structured analytical table and derived fields
 Supporting Analysis	         Contains category, region, customer, product, and monthly PivotTables
 
-Download the Interactive Workbook
+## Download the Interactive Workbook
 
-Download the completed Excel workbook
+[⬇️ Download the completed Excel workbook](./Retail%20Sales%20Analytic%20Dashboard.xlsx)
 
 The workbook should be downloaded and opened in the Microsoft Excel desktop application. Some features, including PivotCharts, slicers, structured references, and the Excel Data Model, may not function correctly in a browser or Google Sheets preview.
 
