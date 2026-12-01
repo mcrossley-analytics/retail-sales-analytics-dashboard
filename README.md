@@ -143,6 +143,7 @@ Statistical Analysis Screenshots
 
 Risks and Opportunities
   Risks
+  
     - Approximately 18.7% of order lines were loss-making, producing combined gross losses of $53,871.
     - All 303 order lines discounted by 50% or more were loss-making, with combined losses of $34,148.
     - This relationship warrants further investigation, although the analysis does not prove that discounting alone caused the losses.
@@ -157,6 +158,7 @@ Risks and Opportunities
     - Investigate the commercial and cost conditions behind loss-making transactions before introducing discount restrictions.
 
 Excel Skills Demonstrated
+
   - Data cleaning and preparation
   - Excel Tables and structured references
   - PivotTables and PivotCharts
@@ -194,6 +196,7 @@ Download the completed Excel workbook
 The workbook should be downloaded and opened in the Microsoft Excel desktop application. Some features, including PivotCharts, slicers, structured references, and the Excel Data Model, may not function correctly in a browser or Google Sheets preview.
 
 Data Limitations
+
   - The dataset is historical and ends in 2014.
   - The primary reporting scope is the United States in 2014.
   - No budget or target data was provided.
@@ -203,6 +206,7 @@ Data Limitations
   - The observed relationship between high discounts and losses does not, by itself, establish causation.
 
 Project Outcome
+  
   This project demonstrates an end-to-end Excel analysis workflow, beginning with transaction-level data and progressing through structured calculations, interactive reporting, statistical analysis, and business recommendations.
   
   The final workbook was designed to help a management audience move beyond headline revenue and evaluate the underlying drivers of profitability, risk, and future growth.
