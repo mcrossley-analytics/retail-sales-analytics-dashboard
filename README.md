@@ -1,5 +1,6 @@
-<img width="957" height="505" alt="executive-dashboard" src="https://github.com/user-attachments/assets/ae543d22-895c-497c-b949-a1bebf029d95" />
 Retail Sales Analytics Dashboard
+
+<img width="957" height="505" alt="executive-dashboard" src="https://github.com/user-attachments/assets/ae543d22-895c-497c-b949-a1bebf029d95" />
 
 Project Overview
   This project analyzes more than 50,000 retail transaction records using Microsoft Excel.
