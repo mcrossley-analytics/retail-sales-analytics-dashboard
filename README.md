@@ -201,4 +201,4 @@ Data Limitations
 Project Outcome
   This project demonstrates an end-to-end Excel analysis workflow, beginning with transaction-level data and progressing through structured calculations, interactive reporting, statistical analysis, and business recommendations.
   
-  The final workbook was designed to help a management audience move beyond headline revenue and evaluate the underlying drivers of profitability, risk, and future growth.<img width="324" height="2268" alt="image" src="https://github.com/user-attachments/assets/49d25371-4721-4196-97f2-286e6570788c" />
+  The final workbook was designed to help a management audience move beyond headline revenue and evaluate the underlying drivers of profitability, risk, and future growth.
